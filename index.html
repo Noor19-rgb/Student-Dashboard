@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1><i>Student Dashboard</i></h1>
+        <p>Complete <b>Profile </b> <br>
+            Academic Year 2026</p>
+        
+    </header>
+    <main>
+        <section>
+            <h2>Student Profile</h2>
+                <a href="https://www.education.gov.pk/" target="_blank">
+                    <img src="pfpic.jpg" alt="Student Picture" width="150" height="150">
+                </a>
+                <div>
+                    <p><b>.............</b> <sup>(Student)</sup></p>
+                    <p><b>Roll No:</b> bc250447159</p>
+                    <p><b>Program:</b>BS Computer Science</p>
+                    <p><b>University:</b> Virtual university <sub>(okara)</sub></p>
+                    <p> <b>Session:</b>2025-2029</p>
+                </div>         
+        </section>
+        <section>
+            <h3>Academic Performance <sub>(Marks)</sub></h3>
+            <table>
+                <thead>
+                    <tr >
+                        <th><b>Subject</b></th>
+                        <th><b>Total</b></th>
+                        <th><b>Obtained</b></th>
+                        <th><b>Percentage</b></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Programming Fundamentals</td>
+                        <td>100</td>
+                        <td><b>88</b></td>
+                        <td>88%</td>
+                    </tr>
+                    <tr>
+                        <td>Mathematics</td>
+                        <td>100</td>
+                        <td><b>92</b></td>
+                        <td>92%</td>
+                    </tr>
+                    <tr>
+                        <td>English</td>
+                        <td>100</td>
+                        <td><b>79</b></td>
+                        <td>79%</td>
+                    </tr>
+                    <tr>
+                        <td>Introduction of Programming</td>
+                        <td>100</td>
+                        <td><b>85</b></td>
+                        <td>85%</td>
+                    </tr>
+                    <tr>
+                        <td>Web Development</td>
+                        <td>100</td>
+                        <td><b>94</b></td>
+                        <td>94%</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p><i>Total Marks:</i> <b>500</b> <br>
+                 <i>Obtained:</i> <b>438</b> <br>
+                 <i>Percentage:</i> <b>87.6%</b></p>
+            
+        </section>
+        <section>
+            <h3>Technical Hobbies</h3>
+            <ul>
+                <li><b>Coding</b> <sub>(C++)</sub></li>
+                <li><b>Web Development</b> <sub>(HTML, CSS, JavaScript)</sub></li>
+            </ul>
+          
+        </section>
+        <section>
+            <h3>Admission Form <sub>(for new session)</sub></h3>
+            <form>
+                <div>
+                    <label><b>Full Name:</b></label>
+                    <input type="text" name="fullname" placeholder="Enter your full name" required>
+                </div>
+                <br>
+                <div>
+                    <label><b>Password:</b></label>
+                    <input type="password" name="password" placeholder="Create a password" required>
+                </div>
+                <br>
+                <div>
+                    <label><b>Gender:</b></label>
+                    <input type="radio" name="gender" value="male" id="male">
+                    <label for="male">Male</label>
+                    <input type="radio" name="gender" value="female" id="female">
+                    <label for="female">Female</label>
+                    <input type="radio" name="gender" value="other" id="other">
+                    <label for="other">Other</label>
+                </div>
+                <br>
+                <div>
+                    <label><b>Skills:</b></label>
+                    <input type="checkbox" name="skill1" value="python" id="python">
+                    <label for="python">Python</label>
+                    <input type="checkbox" name="skill2" value="java" id="java">
+                    <label for="java">Java</label>
+                    <input type="checkbox" name="skill3" value="html" id="html">
+                    <label for="html">HTML/CSS</label>
+                    <input type="checkbox" name="skill4" value="javascript" id="javascript">
+                    <label for="javascript">JavaScript</label>
+                    <input type="checkbox" name="skill5" value="sql" id="sql">
+                    <label for="sql">SQL</label>
+                </div>
+                <br>
+                <div>
+                    <label><b>City:</b></label>
+                    <select name="city" required>
+                        <option value="">Select City</option>
+                        <option value="lahore">Okara</option>
+                        <option value="karachi">Lahore</option>
+                        <option value="islamabad">Islamabad</option>
+                        <option value="rawalpindi">Karachi</option>
+                        <option value="faisalabad">Sialkot</option>
+                    </select>
+                </div>
+                <br>
+                <div>
+                    <label><b>Feedback:</b></label>
+                    <textarea name="feedback" rows="4" cols="50" placeholder="Write your feedback here..."></textarea>
+                </div>
+                <br>
+                <button type="submit"><b>Submit</b> <sup>➤</sup></button>
+            </form>
+           
+        </section>
+
+    </main>
+    <footer>
+        <p>© 2026 Student Dashboard <br>
+        <i>All Rights Reserved</i> <br>
+         Designed by <b> NoorFatima </b> </p>
+    </footer>
+
+</body>
+
+</html>
